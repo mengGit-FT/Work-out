@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Work-out</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Nunito:wght@300;400;600;700&family=Orbitron:wght@600;800&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <div class="wrapper">
+      <!-- Header -->
+
+      <header>
+        <div class="header-eyebrow">⚡ Training Program</div>
+        <h1>WEEKLY <em>GYM</em><br />SCHEDULE</h1>
+        <p class="header-sub">Beginner – Intermediate · 6 Active Days</p>
+        <div class="divider"></div>
+      </header>
+
+      <!-- Day tabs -->
+
+      <div class="day-tabs" id="dayTabs"></div>
+
+      <!-- Main panel -->
+
+      <div class="schedule-panel" id="schedulePanel"></div>
+
+      <!-- Weekly stats -->
+
+      <div class="weekly-strip">
+        <div class="strip-card">
+          <div class="strip-num">6</div>
+          <div class="strip-label">Training Days</div>
+        </div>
+        <div class="strip-card">
+          <div class="strip-num">21</div>
+          <div class="strip-label">Exercises</div>
+        </div>
+        <div class="strip-card">
+          <div class="strip-num" id="totalSets">0</div>
+          <div class="strip-label">Total Sets</div>
+        </div>
+        <div class="strip-card">
+          <div class="strip-num" id="doneCount">0</div>
+          <div class="strip-label">Completed</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
